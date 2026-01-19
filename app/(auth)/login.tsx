@@ -1,4 +1,5 @@
 import { useLogin } from "@/hooks/useLogin";
+import { router } from "expo-router";
 import React from "react";
 import {
   Pressable,
@@ -48,6 +49,18 @@ export default function LoginScreen() {
             <ActivityIndicator color="#fff" />
           ) : (
             <Text style={styles.buttonText}>Ingresar</Text>
+          )}
+        </Pressable>
+        <Pressable
+          style={styles.apiButton}
+          onPress={() => {
+            router.replace("/(auth)/register");
+          }}
+        >
+          {loading ? (
+            <ActivityIndicator color="#fff" />
+          ) : (
+            <Text style={styles.buttonText}>Registrarse</Text>
           )}
         </Pressable>
 

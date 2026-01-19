@@ -37,6 +37,6 @@ export const useLogin = () => {
     setPassword,
     apiResponse,
     loading,
-    handleLogin,
+    handleLogin
   };
 };
